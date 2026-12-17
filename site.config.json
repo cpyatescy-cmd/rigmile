@@ -1,0 +1,19 @@
+{
+  "name": "RigMile UK",
+  "shortName": "RigMile",
+  "tagline": "UK cost per mile, sorted",
+  "siteUrl": "https://cpyatescy-cmd.github.io/rigmile",
+  "repoUrl": "https://github.com/cpyatescy-cmd/rigmile",
+  "market": "United Kingdom",
+  "currency": "GBP",
+  "timezone": "Europe/London",
+  "locale": "en-GB",
+  "defaultDescription": "Free UK cost per mile, break-even, load profit, fuel, factoring and HMRC mileage calculators for HGV owner-drivers, van couriers and sole traders. Prices in GBP, no signup, your numbers stay in your browser.",
+  "adsenseClient": "",
+  "analytics": {
+    "provider": "",
+    "siteId": ""
+  },
+  "partnersFile": "data/partners.json",
+  "customDomain": ""
+}

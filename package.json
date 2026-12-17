@@ -1,0 +1,17 @@
+{
+  "name": "rigmile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RigMile — free owner-operator and hotshot trucking cost-per-mile, break-even rate, fuel and factoring calculators.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test tests/calc.test.mjs",
+    "fetch:data": "node scripts/fetch-uk-fuel.mjs",
+    "preview": "node scripts/serve.mjs",
+    "verify": "npm run test && npm run build && node scripts/verify-dist.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

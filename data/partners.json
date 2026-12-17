@@ -1,0 +1,32 @@
+{
+  "note": "Affiliate / partner slots. They render only when enabled is true AND items is non-empty. Use rel=sponsored nofollow automatically. Replace placeholder URLs with your approved affiliate or partner links before enabling. Never enable an offer you have not verified.",
+  "slots": [
+    {
+      "id": "fuel-cards",
+      "title": "Fuel card & discount programs",
+      "description": "Save on diesel at the pump. Partner links appear here once approved.",
+      "enabled": false,
+      "items": [
+        { "name": "Example fuel card (replace)", "url": "", "note": "Placeholder — not an endorsement" }
+      ]
+    },
+    {
+      "id": "factoring",
+      "title": "Freight factoring & invoice finance",
+      "description": "Compare factoring fees before you sign. Partner links appear here once approved.",
+      "enabled": false,
+      "items": [
+        { "name": "Example factoring partner (replace)", "url": "", "note": "Placeholder — not an endorsement" }
+      ]
+    },
+    {
+      "id": "insurance-eld",
+      "title": "Insurance, ELD & back-office tools",
+      "description": "Tools for new and growing carriers. Partner links appear here once approved.",
+      "enabled": false,
+      "items": [
+        { "name": "Example partner (replace)", "url": "", "note": "Placeholder — not an endorsement" }
+      ]
+    }
+  ]
+}

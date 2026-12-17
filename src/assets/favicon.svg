@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RigMile UK">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffbe4a"/>
+      <stop offset="1" stop-color="#e0800c"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a111d"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#g)"/>
+  <path d="M20 46V18h13.5c6.6 0 10.5 3.5 10.5 9.2 0 3.9-2 6.9-5.5 8.2L45 46h-7.8l-5.6-9.4h-4V46H20zm7.6-15.3h5.4c2.6 0 4.1-1.3 4.1-3.5s-1.5-3.4-4.1-3.4h-5.4v6.9z" fill="#1c1302"/>
+  <rect x="14" y="50" width="36" height="3" rx="1.5" fill="#1c1302" opacity="0.6"/>
+</svg>

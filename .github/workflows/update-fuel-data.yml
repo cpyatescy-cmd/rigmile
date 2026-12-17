@@ -1,0 +1,57 @@
+name: Refresh UK road fuel prices and redeploy
+
+# DESNZ publishes the weekly road fuel prices table on GOV.UK on Tuesday
+# mornings (UK time). Run at 11:00 UTC (11:00 GMT in winter) to allow for the
+# release, then commit and let deploy.yml publish the new build.
+on:
+  schedule:
+    - cron: '0 11 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fuel-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch and validate latest GOV.UK weekly road fuel prices
+        run: npm run fetch:data
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Verify a build succeeds with the new data
+        run: |
+          npm run build
+          node scripts/verify-dist.mjs
+
+      - name: Commit updated data snapshot if it changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- data/uk-fuel-prices.json; then
+            echo "Fuel data unchanged since last run."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git add data/uk-fuel-prices.json
+            git commit -m "chore(data): refresh UK road fuel prices ($(date -u +%Y-%m-%d))"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push snapshot to main (triggers deploy workflow)
+        if: steps.commit.outputs.changed == 'true'
+        run: git push origin HEAD:main
