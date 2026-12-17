@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HGV Cost Per Mile Calculator UK (GBP) | RigMile UK</title>
+<meta name="description" content="Free UK trucking cost per mile calculator in GBP. Work out your HGV owner-driver cost per mile, break-even rate and minimum rate per loaded mile with live UK diesel prices.">
+<link rel="canonical" href="https://cpyatescy-cmd.github.io/rigmile/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a111d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="RigMile UK">
+<meta property="og:title" content="HGV Cost Per Mile Calculator UK (GBP) | RigMile UK">
+<meta property="og:description" content="Free UK trucking cost per mile calculator in GBP. Work out your HGV owner-driver cost per mile, break-even rate and minimum rate per loaded mile with live UK diesel prices.">
+<meta property="og:url" content="https://cpyatescy-cmd.github.io/rigmile/">
+<meta property="og:image" content="https://cpyatescy-cmd.github.io/rigmile/assets/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HGV Cost Per Mile Calculator UK (GBP) | RigMile UK">
+<meta name="twitter:description" content="Free UK trucking cost per mile calculator in GBP. Work out your HGV owner-driver cost per mile, break-even rate and minimum rate per loaded mile with live UK diesel prices.">
+<link rel="icon" href="/rigmile/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/rigmile/assets/styles.css">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RigMile UK — HGV Cost Per Mile Calculator","description":"Free UK cost per mile, break-even and minimum rate calculator for HGV owner-drivers, in GBP with pence-per-litre diesel and UK MPG.","url":"https://cpyatescy-cmd.github.io/rigmile/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript for live calculation; example results are shown without it.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"inLanguage":"en-GB","publisher":{"@type":"Organization","name":"RigMile UK"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I work out my cost per mile in the UK?","acceptedAnswer":{"@type":"Answer","text":"Add up every fixed monthly cost (finance, insurance, road tax, O-licence, tachograph, yard and overhead) and divide by the miles you run in a month. Then add your variable costs per mile: fuel, maintenance, tyres, your own pay, tolls and other running costs. Fuel cost per mile is (pence per litre ÷ 100) × 4.54609 ÷ UK MPG. Fixed plus variable gives your all-in cost per mile in pounds."}},{"@type":"Question","name":"What is a good rate per mile for an HGV owner-driver in the UK?","acceptedAnswer":{"@type":"Answer","text":"There is no universal number — it depends on your finance payments, insurance, fuel economy, empty running and the margin you need. The only reliable answer is your own break-even rate per loaded mile. Start from your all-in cost per mile, divide by the share of miles that are loaded, then gross up for factoring fees and your profit target. RigMile UK does that calculation for you."}},{"@type":"Question","name":"Should I include my own wages in cost per mile?","acceptedAnswer":{"@type":"Answer","text":"Yes. If your rate only covers the truck, you are working for free. Put a realistic hourly or per-mile wage into the “Your pay” field so every load you quote covers both the vehicle and you. The example preset uses £0.65 per mile as a placeholder — replace it with what you actually need to take home."}},{"@type":"Question","name":"How does empty running (deadhead) change my break-even rate?","acceptedAnswer":{"@type":"Answer","text":"You pay costs on every mile but only invoice loaded miles. If 12% of your miles are empty, every loaded mile has to carry the cost of the empty ones: break-even per loaded mile = all-in cost per mile ÷ (1 − deadhead %). Higher deadhead means a higher rate per loaded mile for the same total work."}},{"@type":"Question","name":"How is fuel cost per mile calculated with pence per litre and UK MPG?","acceptedAnswer":{"@type":"Answer","text":"UK MPG uses an imperial gallon of 4.54609 litres. Fuel cost per mile = (diesel price in pence ÷ 100) × 4.54609 ÷ MPG. At 184.74p per litre and 8 MPG, that is £1.05 per mile. Do not use US gallons (3.785 litres) — the numbers will be wrong by about 20%."}},{"@type":"Question","name":"Does freight factoring change the rate I need to quote?","acceptedAnswer":{"@type":"Answer","text":"Yes. If a factor takes 3% of the invoice, only 97% of your revenue reaches you. To keep a 15% profit margin on top of your costs, your minimum rate per loaded mile is break-even ÷ (1 − 0.03 − 0.15). Check the fee in pounds and its annualised cost with our factoring calculator before you sign a contract."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpyatescy-cmd.github.io/rigmile/"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/rigmile/" aria-label="RigMile UK home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>RigMile UK<small>UK · GBP (£)</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/rigmile/" aria-current="page">Cost per Mile</a>
+      <a href="/rigmile/load-profit-calculator/">Load Profit</a>
+      <a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel Cost</a>
+      <a href="/rigmile/factoring-fee-calculator/">Factoring</a>
+      <a href="/rigmile/van-courier-cost-per-mile-calculator/">Van Courier</a>
+      <a href="/rigmile/hmrc-mileage-allowance-calculator/">Mileage</a>
+      <a href="/rigmile/uk-diesel-price/">Diesel Price</a>
+      <a href="/rigmile/methodology/">Methodology</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Free UK owner-driver calculators · Updated weekly</p>
+      <h1>HGV cost per mile calculator (UK)</h1>
+      <p class="lede">Work out what your lorry, van or courier business really costs to run in pounds per mile — then turn that into the minimum rate you should quote per loaded mile. Built for UK owner-drivers, with the latest GOV.UK diesel price built in.</p>
+      <ul class="hero-points">
+        <li>True cost per mile in GBP: finance, insurance, road tax, fuel, maintenance, tyres, your pay and tolls.</li>
+        <li>Break-even and minimum rate per loaded mile, with deadhead, factoring fees and profit target included.</li>
+        <li>UK diesel price prefilled from the latest weekly DESNZ release: <strong>184.74p per litre</strong> (week ending 14 December 2026).</li>
+        <li>Free, no signup, mobile-friendly. Your numbers stay in your browser and are never uploaded.</li>
+      </ul>
+    </div>
+    <aside class="hero-card" aria-label="Latest UK diesel price">
+      <h2>Latest UK average diesel price</h2>
+      <div class="stat-big">184.74p <small>/ litre</small></div>
+      <div style="margin-top:6px"><span class="delta down">▼ -2.70p vs last week (-1.44%)</span>
+  <span class="delta up">▲ +38.60p vs year ago (+26.41%)</span></div>
+      <div class="stat-sub" style="margin-top:10px">Week ending 14 December 2026 · DESNZ Weekly road fuel prices (GOV.UK). Petrol: 150.60p/l.</div>
+      <div class="mini-grid">
+        <div class="mini"><div class="k">At 8 UK MPG</div><div class="v">£1.050/mi</div></div>
+        <div class="mini"><div class="k">At 10 UK MPG</div><div class="v">£0.840/mi</div></div>
+        <div class="mini"><div class="k">52-week average</div><div class="v">175.12p/l</div></div>
+        <div class="mini"><div class="k">52-week range</div><div class="v">140.7–200.0p</div></div>
+      </div>
+      <p style="margin:14px 0 0;font-size:0.9rem"><a href="/rigmile/uk-diesel-price/">See the UK diesel price history and fuel cost tables →</a></p>
+    </aside>
+  </div>
+</section>
+
+<section class="wrap" id="calculator" style="padding-top:6px">
+  <h2 style="margin-top:10px">Calculate your cost per mile and minimum rate</h2>
+  <p style="color:var(--muted);max-width:72ch">Start from an example preset, then replace every figure with your own. Results update as you type. Diesel is in pence per litre and fuel economy in UK MPG.</p>
+  <div class="calc" data-calc-root>
+  <div class="calc-top">
+    <strong style="font-size:1.02rem">Cost per mile &amp; minimum rate calculator</strong>
+    <div class="presets" role="group" aria-label="Example presets">
+      <button type="button" class="preset-btn" data-preset="hgv" aria-pressed="true">Artic HGV owner-driver</button>
+      <button type="button" class="preset-btn" data-preset="rigid" aria-pressed="false">Rigid lorry (18-tonne)</button>
+      <button type="button" class="preset-btn" data-preset="van" aria-pressed="false">Self-employed van courier</button>
+    </div>
+  </div>
+  <div class="calc-layout">
+    <form data-calc="cpm" data-storage-key="rigmile.cpm.v1" data-preset-default="hgv" novalidate>
+    <fieldset class="fieldset">
+      <legend>Fixed monthly costs</legend>
+      <div class="fields">
+      <div class="field">
+        <label for="cpm-truckPayment">Vehicle finance or lease</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-truckPayment" name="truckPayment" value="1850" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      <div class="field">
+        <label for="cpm-trailerPayment">Trailer finance or lease</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-trailerPayment" name="trailerPayment" value="420" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      <div class="field">
+        <label for="cpm-insurance">Insurance</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-insurance" name="insurance" value="680" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      <div class="field">
+        <label for="cpm-roadTaxPermits">Road tax, O-licence &amp; permits</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-roadTaxPermits" name="roadTaxPermits" value="140" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      <div class="field">
+        <label for="cpm-tachographSoftware">Tachograph, telematics &amp; software</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-tachographSoftware" name="tachographSoftware" value="45" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      <div class="field">
+        <label for="cpm-parkingYard">Parking, yard &amp; base</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-parkingYard" name="parkingYard" value="180" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      <div class="field">
+        <label for="cpm-overhead">Accounting, CPC &amp; other overhead</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-overhead" name="overhead" value="180" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+    <fieldset class="fieldset">
+      <legend>Miles, fuel &amp; UK diesel price</legend>
+      <div class="fields three">
+        <div class="field">
+        <label for="cpm-milesPerMonth">Total miles per month</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="cpm-milesPerMonth" name="milesPerMonth" value="7500" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">mi</span>
+        </div>
+        <span class="hint">Include empty running</span>
+      </div>
+        <div class="field">
+        <label for="cpm-mpg">Fuel economy</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="cpm-mpg" name="mpg" value="8" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">MPG</span>
+        </div>
+        <span class="hint">UK (imperial) MPG</span>
+      </div>
+        <div class="field">
+        <label for="cpm-dieselPpl">Diesel price</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="cpm-dieselPpl" name="dieselPpl" value="184.74" step="0.01" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">p/l</span>
+        </div>
+        <span class="hint">UK avg 184.74p/l (w/e 14 December 2026)</span>
+      </div>
+      </div>
+    </fieldset>
+    <fieldset class="fieldset">
+      <legend>Running costs per mile</legend>
+      <div class="fields three">
+        <div class="field">
+        <label for="cpm-maintenancePerMile">Maintenance &amp; repairs</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-maintenancePerMile" name="maintenancePerMile" value="0.28" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="cpm-tiresPerMile">Tyres</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-tiresPerMile" name="tiresPerMile" value="0.12" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="cpm-driverPayPerMile">Your pay (wage)</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-driverPayPerMile" name="driverPayPerMile" value="0.65" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="cpm-otherPerMile">Other variable costs</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-otherPerMile" name="otherPerMile" value="0.05" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="cpm-tollsMonthly">Tolls &amp; crossings</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="cpm-tollsMonthly" name="tollsMonthly" value="120" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mo</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+    <fieldset class="fieldset">
+      <legend>Deadhead, factoring &amp; profit</legend>
+      <div class="fields three">
+        <div class="field">
+        <label for="cpm-deadheadPct">Empty running (deadhead)</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="cpm-deadheadPct" name="deadheadPct" value="12" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">%</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="cpm-factoringPct">Factoring fee</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="cpm-factoringPct" name="factoringPct" value="3" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">%</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="cpm-profitTargetPct">Profit target</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="cpm-profitTargetPct" name="profitTargetPct" value="15" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">%</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+  </form>
+    <aside class="results" aria-label="Results">
+      <h2>Your results</h2>
+      <div class="result-hero">
+        <div class="label">Minimum rate to quote per loaded mile</div>
+        <div class="value"><span data-out="cpm.minRatePerLoadedMile" data-format="gbp">£3.65</span></div>
+      </div>
+      <div class="result-grid">
+        <div class="result"><div class="label">All-in cost per mile</div><div class="value"><span data-out="cpm.allInCpm" data-format="gbp3">£2.632</span></div></div>
+        <div class="result"><div class="label">Break-even / loaded mile</div><div class="value"><span data-out="cpm.breakEvenPerLoadedMile" data-format="gbp3">£2.991</span></div></div>
+        <div class="result"><div class="label">Fixed cost / mile</div><div class="value"><span data-out="cpm.fixedCpm" data-format="gbp3">£0.466</span></div></div>
+        <div class="result"><div class="label">Variable cost / mile</div><div class="value"><span data-out="cpm.variableCpm" data-format="gbp3">£2.166</span></div></div>
+        <div class="result"><div class="label">Fuel cost / mile</div><div class="value"><span data-out="cpm.fuelCpm" data-format="gbp3">£1.050</span></div></div>
+        <div class="result"><div class="label">Loaded miles / month</div><div class="value"><span data-out="cpm.loadedMiles" data-format="num">6,600</span></div></div>
+        <div class="result"><div class="label">Total monthly cost</div><div class="value"><span data-out="cpm.monthlyTotalCost" data-format="gbp">£19,738.54</span></div></div>
+        <div class="result"><div class="label">Revenue target / month</div><div class="value"><span data-out="cpm.monthlyRevenueTarget" data-format="gbp">£24,071.39</span></div></div>
+        <div class="result"><div class="label">Profit at target / month</div><div class="value"><span data-out="cpm.monthlyProfit" data-format="gbp" data-sign="profit">£3,610.71</span></div></div>
+        <div class="result"><div class="label">Factoring fee / month</div><div class="value"><span data-out="cpm.monthlyFactoringFee" data-format="gbp">£722.14</span></div></div>
+      </div>
+      <div class="table-wrap compact" style="margin-top:14px">
+        <table>
+          <thead><tr><th>Cost bucket</th><th class="num">£ / mile</th><th class="num">£ / month</th></tr></thead>
+          <tbody>
+        <tr>
+          <td>Fixed costs</td>
+          <td class="num"><span data-out="cpm.breakdown.fixed.perMile" data-format="gbp3">£0.466</span></td>
+          <td class="num"><span data-out="cpm.breakdown.fixed.monthly" data-format="gbp">£3,495.00</span></td>
+        </tr>
+        <tr>
+          <td>Fuel (pence/litre × 4.54609 ÷ UK MPG)</td>
+          <td class="num"><span data-out="cpm.breakdown.fuel.perMile" data-format="gbp3">£1.050</span></td>
+          <td class="num"><span data-out="cpm.breakdown.fuel.monthly" data-format="gbp">£7,873.54</span></td>
+        </tr>
+        <tr>
+          <td>Maintenance &amp; repairs</td>
+          <td class="num"><span data-out="cpm.breakdown.maintenance.perMile" data-format="gbp3">£0.280</span></td>
+          <td class="num"><span data-out="cpm.breakdown.maintenance.monthly" data-format="gbp">£2,100.00</span></td>
+        </tr>
+        <tr>
+          <td>Tyres</td>
+          <td class="num"><span data-out="cpm.breakdown.tires.perMile" data-format="gbp3">£0.120</span></td>
+          <td class="num"><span data-out="cpm.breakdown.tires.monthly" data-format="gbp">£900.00</span></td>
+        </tr>
+        <tr>
+          <td>Your pay (driver wage)</td>
+          <td class="num"><span data-out="cpm.breakdown.driverPay.perMile" data-format="gbp3">£0.650</span></td>
+          <td class="num"><span data-out="cpm.breakdown.driverPay.monthly" data-format="gbp">£4,875.00</span></td>
+        </tr>
+        <tr>
+          <td>Other variable costs</td>
+          <td class="num"><span data-out="cpm.breakdown.other.perMile" data-format="gbp3">£0.050</span></td>
+          <td class="num"><span data-out="cpm.breakdown.other.monthly" data-format="gbp">£375.00</span></td>
+        </tr>
+        <tr>
+          <td>Tolls &amp; crossings</td>
+          <td class="num"><span data-out="cpm.breakdown.tolls.perMile" data-format="gbp3">£0.016</span></td>
+          <td class="num"><span data-out="cpm.breakdown.tolls.monthly" data-format="gbp">£120.00</span></td>
+        </tr>
+          </tbody>
+          <tfoot><tr><td>All-in cost</td><td class="num"><span data-out="cpm.allInCpm" data-format="gbp3">£2.632</span></td><td class="num"><span data-out="cpm.monthlyTotalCost" data-format="gbp">£19,738.54</span></td></tr></tfoot>
+        </table>
+      </div>
+      
+      <div class="error-box" data-error role="alert" hidden></div>
+      <div class="verdict" data-verdict aria-live="polite"></div>
+      <div class="calc-actions">
+        <button type="button" class="btn btn-primary" data-share>Copy share link</button>
+        <button type="button" class="btn" data-reset>Reset to example</button>
+      </div>
+      <p class="calc-foot">GBP (£) · UK gallons &amp; miles. Your figures stay in your browser (localStorage) and are never uploaded.</p>
+    </aside>
+  </div>
+</div>
+</section>
+
+<section class="wrap">
+  <h2>Free calculators for UK drivers and owner-operators</h2>
+  <div class="tool-grid">
+    <a class="tool-card" href="/rigmile/break-even-rate-calculator/">
+  <span class="tag">Rate check</span>
+  <strong>Break-even rate calculator</strong>
+  <span class="desc">Turn your cost per mile into the minimum rate per loaded mile for a specific trip, including deadhead, factoring and margin.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/load-profit-calculator/">
+  <span class="tag">Load board</span>
+  <strong>Load profit calculator</strong>
+  <span class="desc">Paste in a rate and mileage to see net profit, margin and the break-even rate before you accept a load.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/fuel-cost-per-mile-calculator/">
+  <span class="tag">Fuel</span>
+  <strong>Fuel cost per mile calculator</strong>
+  <span class="desc">Convert pence per litre and UK MPG into fuel cost per mile, per 100 miles and per trip.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/van-courier-cost-per-mile-calculator/">
+  <span class="tag">Van courier</span>
+  <strong>Van courier cost per mile</strong>
+  <span class="desc">Self-employed courier and delivery driver calculator in GBP, with van finance, insurance, maintenance and fuel.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/factoring-fee-calculator/">
+  <span class="tag">Cash flow</span>
+  <strong>Factoring fee calculator</strong>
+  <span class="desc">See what invoice factoring really costs — the fee in pounds and the annualised cost of the advance.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/hmrc-mileage-allowance-calculator/">
+  <span class="tag">Tax / HMRC</span>
+  <strong>HMRC mileage allowance calculator</strong>
+  <span class="desc">Work out the 45p / 25p simplified-expenses deduction for business miles in a car or van.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/uk-diesel-price/">
+  <span class="tag">UK data</span>
+  <strong>UK diesel price tracker</strong>
+  <span class="desc">Latest average UK diesel and petrol pump prices from GOV.UK, the 2-year trend, duty and VAT split.</span>
+  <span class="go">Open calculator →</span>
+</a>
+<a class="tool-card" href="/rigmile/methodology/">
+  <span class="tag">Formulas</span>
+  <strong>Methodology &amp; data sources</strong>
+  <span class="desc">Every formula, assumption, preset and source used on RigMile UK, written out so you can audit it.</span>
+  <span class="go">Open calculator →</span>
+</a>
+  </div>
+</section>
+
+<section class="wrap prose">
+  <h2>How to calculate cost per mile for your HGV</h2>
+  <p>Cost per mile is your total monthly operating cost divided by the miles you run. The trick is to split costs that happen every month whether the wheels turn or not (fixed) from costs that rise with every mile (variable).</p>
+  <div class="formula">Fixed cost per mile = total fixed monthly costs ÷ total miles per month
+Fuel cost per mile = (diesel pence per litre ÷ 100) × 4.54609 ÷ UK MPG
+Variable cost per mile = fuel + maintenance + tyres + your pay + other + (tolls ÷ miles)
+All-in cost per mile = fixed cost per mile + variable cost per mile
+Break-even per loaded mile = all-in cost per mile ÷ (1 − deadhead %)
+Minimum rate per loaded mile = break-even ÷ (1 − factoring % − profit target %)</div>
+  <p>Work through it in four steps:</p>
+  <ol>
+    <li><strong>List your fixed monthly costs.</strong> Finance or lease payments on the truck and trailer, insurance, road tax, O-licence and plates, tachograph analysis or telematics, yard or parking, accounting, CPC training and any dispatch or admin fees.</li>
+    <li><strong>Add your running costs.</strong> Fuel from pence per litre and UK MPG, plus realistic maintenance and tyre reserves per mile, your own pay, any other variable costs and monthly tolls spread over your miles.</li>
+    <li><strong>Divide by the miles you actually run.</strong> Use total miles including empty running. The more miles you spread fixed costs over, the lower your fixed cost per mile — but only if the work is really there.</li>
+    <li><strong>Convert to a loaded-mile rate.</strong> Divide by the share of miles that are loaded, then gross up for factoring fees and the profit you want to keep.</li>
+  </ol>
+
+  <h2>Worked example: UK artic owner-driver at 7,500 miles a month</h2>
+  <p>The numbers below come from the default example preset with diesel at <strong>184.74p per litre</strong> and <strong>8 UK MPG</strong>. They are illustrative starting points, not industry benchmarks — replace them with your own figures.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Cost bucket</th><th class="num">£ per mile</th><th class="num">£ per month</th></tr></thead>
+    <tbody><tr><td>Fixed costs</td><td class="num">£0.466</td><td class="num">£3,495.00</td></tr>
+<tr><td>Fuel (pence/litre × 4.54609 ÷ UK MPG)</td><td class="num">£1.050</td><td class="num">£7,873.54</td></tr>
+<tr><td>Maintenance &amp; repairs</td><td class="num">£0.280</td><td class="num">£2,100.00</td></tr>
+<tr><td>Tyres</td><td class="num">£0.120</td><td class="num">£900.00</td></tr>
+<tr><td>Your pay (driver wage)</td><td class="num">£0.650</td><td class="num">£4,875.00</td></tr>
+<tr><td>Other variable costs</td><td class="num">£0.050</td><td class="num">£375.00</td></tr>
+<tr><td>Tolls &amp; crossings</td><td class="num">£0.016</td><td class="num">£120.00</td></tr></tbody>
+    <tfoot><tr><td>All-in cost</td><td class="num">£2.632</td><td class="num">£19,738.54</td></tr></tfoot>
+  </table>
+</div>
+  <p>At £2.632 all-in cost per mile, running 7,500 miles a month costs about <strong>£19,738.54</strong>. With 12% empty running, 6,600 miles are loaded, so the break-even rate is <strong>£2.99</strong> per loaded mile. Add a 3% factoring fee and a 15% profit target and the minimum quote is <strong>£3.65</strong> per loaded mile — roughly <strong>£24,071</strong> of revenue a month to leave <strong>£3,611</strong> profit after factoring.</p>
+  <div class="callout"><strong>Remember:</strong> the example includes £1,850 a month for truck finance, £680 insurance, £0.65 per mile for your own pay and £120 of tolls. If your finance is lower because the truck is paid off, or your insurance is higher because you are a new operator, change the numbers — the answer is only as good as your inputs.</div>
+
+  <h2>Why deadhead, factoring and profit belong in your rate</h2>
+  <p>Quoting your all-in cost per mile is the fastest way to lose money. Three things sit between cost and cash:</p>
+  <ul>
+    <li><strong>Empty running.</strong> A load that pays £3.00 a mile over 300 loaded miles looks fine until you drive 60 miles empty to collect it. You paid costs on 360 miles but only invoiced 300.</li>
+    <li><strong>Factoring fees.</strong> A 3% factor fee comes off the top of gross revenue after you have already paid the costs. On a £10,000 invoice that is £300 — an annualised cost of about 40% on a 30-day, 90% advance.</li>
+    <li><strong>Profit.</strong> Profit is what replaces the truck, covers quiet weeks, pays your tax bill and pays you for the risk. Treat it as a cost of doing business and build it into every quote.</li>
+  </ul>
+  <p>Use the <a href="/rigmile/break-even-rate-calculator/">break-even rate calculator</a> for a specific trip and the <a href="/rigmile/load-profit-calculator/">load profit calculator</a> to check an offer from a broker or customer before you accept it.</p>
+
+  <h2>What to include in each cost bucket</h2>
+  <div class="two-col">
+    <div class="card">
+      <h3>Fixed monthly costs</h3>
+      <ul>
+        <li>Truck and trailer finance or lease payments</li>
+        <li>Insurance (goods in transit, liability, vehicle)</li>
+        <li>Road tax, O-licence fees and plates</li>
+        <li>Tachograph analysis, telematics and software</li>
+        <li>Yard, parking or operating base</li>
+        <li>Accounting, CPC, dispatch and admin overhead</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Running costs per mile</h3>
+      <ul>
+        <li>Fuel: pence per litre × 4.54609 ÷ UK MPG</li>
+        <li>Maintenance and repairs reserve</li>
+        <li>Tyres reserve</li>
+        <li>Your own pay or driver wage</li>
+        <li>Tolls and crossings, spread over monthly miles</li>
+        <li>Other variable costs: AdBlue, consumables, cleaning</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>UK diesel prices and your fuel cost</h2>
+  <p>The UK average pump price for diesel was <strong>184.74p per litre</strong> in the week ending 14 December 2026, according to the latest DESNZ weekly release. Fuel is usually the largest single running cost for an HGV, so a few pence per litre matters: every 10p/litre change moves an 8 MPG truck by about 5.7p per mile. Our <a href="/rigmile/uk-diesel-price/">UK diesel price tracker</a> shows the weekly history, the duty and VAT split, and a fuel cost per mile table at today’s price.</p>
+  <p>For a self-employed courier or van driver, switch the preset to <strong>Self-employed van courier</strong> above or open the <a href="/rigmile/van-courier-cost-per-mile-calculator/">van courier cost per mile calculator</a>. Sole traders and partnerships using their own car or van for business can also check the <a href="/rigmile/hmrc-mileage-allowance-calculator/">HMRC mileage allowance calculator</a> (45p for the first 10,000 miles, 25p after).</p>
+</section>
+
+<section class="wrap faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading">Frequently asked questions</h2>
+  <details><summary>How do I work out my cost per mile in the UK?</summary><p>Add up every fixed monthly cost (finance, insurance, road tax, O-licence, tachograph, yard and overhead) and divide by the miles you run in a month. Then add your variable costs per mile: fuel, maintenance, tyres, your own pay, tolls and other running costs. Fuel cost per mile is (pence per litre ÷ 100) × 4.54609 ÷ UK MPG. Fixed plus variable gives your all-in cost per mile in pounds.</p></details>
+  <details><summary>What is a good rate per mile for an HGV owner-driver in the UK?</summary><p>There is no universal number — it depends on your finance payments, insurance, fuel economy, empty running and the margin you need. The only reliable answer is your own break-even rate per loaded mile. Start from your all-in cost per mile, divide by the share of miles that are loaded, then gross up for factoring fees and your profit target. RigMile UK does that calculation for you.</p></details>
+  <details><summary>Should I include my own wages in cost per mile?</summary><p>Yes. If your rate only covers the truck, you are working for free. Put a realistic hourly or per-mile wage into the “Your pay” field so every load you quote covers both the vehicle and you. The example preset uses £0.65 per mile as a placeholder — replace it with what you actually need to take home.</p></details>
+  <details><summary>How does empty running (deadhead) change my break-even rate?</summary><p>You pay costs on every mile but only invoice loaded miles. If 12% of your miles are empty, every loaded mile has to carry the cost of the empty ones: break-even per loaded mile = all-in cost per mile ÷ (1 − deadhead %). Higher deadhead means a higher rate per loaded mile for the same total work.</p></details>
+  <details><summary>How is fuel cost per mile calculated with pence per litre and UK MPG?</summary><p>UK MPG uses an imperial gallon of 4.54609 litres. Fuel cost per mile = (diesel price in pence ÷ 100) × 4.54609 ÷ MPG. At 184.74p per litre and 8 MPG, that is £1.05 per mile. Do not use US gallons (3.785 litres) — the numbers will be wrong by about 20%.</p></details>
+  <details><summary>Does freight factoring change the rate I need to quote?</summary><p>Yes. If a factor takes 3% of the invoice, only 97% of your revenue reaches you. To keep a 15% profit margin on top of your costs, your minimum rate per loaded mile is break-even ÷ (1 − 0.03 − 0.15). Check the fee in pounds and its annualised cost with our factoring calculator before you sign a contract.</p></details>
+</section>
+<!-- ad-slot:home-after-calculator (disabled: set adsenseClient in site.config.json) -->
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/rigmile/" style="margin-bottom:10px">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RigMile UK<small>UK · GBP (£)</small></span>
+        </a>
+        <p>Free calculators for UK HGV owner-drivers, van couriers and sole traders. No signup, no accounts — your numbers stay in your browser. Prices in GBP (£).</p>
+        <p style="font-size:0.82rem">Latest UK diesel: <strong>184.74p/litre</strong> (week ending 14 December 2026).</p>
+      </div>
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/rigmile/">HGV cost per mile calculator</a></li>
+          <li><a href="/rigmile/break-even-rate-calculator/">Break-even rate calculator</a></li>
+          <li><a href="/rigmile/load-profit-calculator/">Load profit calculator</a></li>
+          <li><a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel cost per mile</a></li>
+          <li><a href="/rigmile/van-courier-cost-per-mile-calculator/">Van courier calculator</a></li>
+          <li><a href="/rigmile/factoring-fee-calculator/">Factoring fee calculator</a></li>
+          <li><a href="/rigmile/hmrc-mileage-allowance-calculator/">HMRC mileage allowance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>UK fuel data</h3>
+        <ul>
+          <li><a href="/rigmile/uk-diesel-price/">UK diesel price history</a></li>
+          <li><a href="/rigmile/uk-diesel-price/#fuel-cost-table">Fuel cost per mile at today’s price</a></li>
+          <li><a href="/rigmile/methodology/#data-sources">Data sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="/rigmile/methodology/">Methodology &amp; formulas</a></li>
+          <li><a href="/rigmile/about/">About</a></li>
+          <li><a href="/rigmile/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Estimates only — not financial, tax or legal advice.</strong> Results depend entirely on the numbers you enter. Default values and presets are illustrative examples, not industry benchmarks. Verify costs against your own records and speak to a qualified accountant before making business decisions.</p>
+      <p>Fuel price data: Department for Energy Security and Net Zero (DESNZ), <em>Weekly road fuel prices</em>, published on GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0. Latest week on this build: 14 December 2026. RigMile UK is independent and not affiliated with DESNZ, GOV.UK, HMRC or any carrier, broker or factor.</p>
+      <p>&copy; 2026 RigMile UK. Built as a static site — no login, no paywall. Prices in GBP (£), UK time.</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="uk-fuel-latest">{"dieselPpl":184.74,"petrolPpl":150.6,"latestDate":"2026-12-14","source":"DESNZ Weekly road fuel prices (GOV.UK)"}</script>
+<script type="module" src="/rigmile/assets/app.js"></script>
+</body>
+</html>

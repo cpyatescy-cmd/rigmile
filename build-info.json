@@ -1,0 +1,94 @@
+{
+  "site": "RigMile UK",
+  "siteUrl": "https://cpyatescy-cmd.github.io/rigmile",
+  "basePath": "/rigmile/",
+  "builtAt": "2026-12-17T11:18:59.781Z",
+  "builtAtUk": "17 Dec 2026, 11:18 GMT",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "timezone": "Europe/London",
+  "fuelDataSource": "Department for Energy Security and Net Zero (DESNZ) — Weekly road fuel prices",
+  "fuelLatestDate": "2026-12-14",
+  "fuelLatestDieselPpl": 184.74,
+  "fuelFetchedAt": "2026-12-17T11:14:22.800Z",
+  "pageCount": 12,
+  "pages": [
+    {
+      "path": "",
+      "file": "index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/",
+      "bytes": 39114
+    },
+    {
+      "path": "break-even-rate-calculator",
+      "file": "break-even-rate-calculator/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/break-even-rate-calculator/",
+      "bytes": 17320
+    },
+    {
+      "path": "load-profit-calculator",
+      "file": "load-profit-calculator/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/load-profit-calculator/",
+      "bytes": 19960
+    },
+    {
+      "path": "fuel-cost-per-mile-calculator",
+      "file": "fuel-cost-per-mile-calculator/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/fuel-cost-per-mile-calculator/",
+      "bytes": 17919
+    },
+    {
+      "path": "van-courier-cost-per-mile-calculator",
+      "file": "van-courier-cost-per-mile-calculator/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/van-courier-cost-per-mile-calculator/",
+      "bytes": 30683
+    },
+    {
+      "path": "factoring-fee-calculator",
+      "file": "factoring-fee-calculator/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/factoring-fee-calculator/",
+      "bytes": 18452
+    },
+    {
+      "path": "hmrc-mileage-allowance-calculator",
+      "file": "hmrc-mileage-allowance-calculator/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/hmrc-mileage-allowance-calculator/",
+      "bytes": 18476
+    },
+    {
+      "path": "uk-diesel-price",
+      "file": "uk-diesel-price/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/uk-diesel-price/",
+      "bytes": 24117
+    },
+    {
+      "path": "methodology",
+      "file": "methodology/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/methodology/",
+      "bytes": 12099
+    },
+    {
+      "path": "about",
+      "file": "about/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/about/",
+      "bytes": 8581
+    },
+    {
+      "path": "privacy",
+      "file": "privacy/index.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/privacy/",
+      "bytes": 9228
+    },
+    {
+      "path": "404",
+      "file": "404.html",
+      "canonical": "https://cpyatescy-cmd.github.io/rigmile/404.html",
+      "bytes": 6108
+    }
+  ],
+  "monetization": {
+    "adsenseConfigured": false,
+    "analyticsConfigured": false,
+    "activePartnerSlots": 0
+  }
+}

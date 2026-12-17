@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cpyatescy-cmd.github.io/rigmile/sitemap.xml

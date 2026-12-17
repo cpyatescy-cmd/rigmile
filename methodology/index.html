@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology, Formulas &amp; Data Sources | RigMile UK</title>
+<meta name="description" content="Every formula behind RigMile UK’s cost per mile, break-even, fuel, factoring and mileage calculators, plus data sources, assumptions and limitations.">
+<link rel="canonical" href="https://cpyatescy-cmd.github.io/rigmile/methodology/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a111d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="RigMile UK">
+<meta property="og:title" content="Methodology, Formulas &amp; Data Sources | RigMile UK">
+<meta property="og:description" content="Every formula behind RigMile UK’s cost per mile, break-even, fuel, factoring and mileage calculators, plus data sources, assumptions and limitations.">
+<meta property="og:url" content="https://cpyatescy-cmd.github.io/rigmile/methodology/">
+<meta property="og:image" content="https://cpyatescy-cmd.github.io/rigmile/assets/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Methodology, Formulas &amp; Data Sources | RigMile UK">
+<meta name="twitter:description" content="Every formula behind RigMile UK’s cost per mile, break-even, fuel, factoring and mileage calculators, plus data sources, assumptions and limitations.">
+<link rel="icon" href="/rigmile/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/rigmile/assets/styles.css">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpyatescy-cmd.github.io/rigmile/"},{"@type":"ListItem","position":2,"name":"Methodology","item":"https://cpyatescy-cmd.github.io/rigmile/methodology/"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/rigmile/" aria-label="RigMile UK home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>RigMile UK<small>UK · GBP (£)</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/rigmile/">Cost per Mile</a>
+      <a href="/rigmile/load-profit-calculator/">Load Profit</a>
+      <a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel Cost</a>
+      <a href="/rigmile/factoring-fee-calculator/">Factoring</a>
+      <a href="/rigmile/van-courier-cost-per-mile-calculator/">Van Courier</a>
+      <a href="/rigmile/hmrc-mileage-allowance-calculator/">Mileage</a>
+      <a href="/rigmile/uk-diesel-price/">Diesel Price</a>
+      <a href="/rigmile/methodology/" aria-current="page">Methodology</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/rigmile/">Home</a></li><li><a href="/rigmile/">Home</a></li><li aria-current="page">Methodology</li></ol></nav>
+<main id="main">
+<div class="wrap page-head">
+  <p class="eyebrow">Transparent by default</p>
+  <h1>Methodology, formulas &amp; data sources</h1>
+  <p class="lede">Every calculator on RigMile UK uses a plain formula, documented here so you can check the arithmetic yourself. All money is in GBP (£), fuel prices in pence per litre, fuel economy in UK MPG and distances in miles.</p>
+</div>
+<section class="wrap prose">
+  <h2>Cost per mile &amp; minimum rate</h2>
+  <div class="formula">Fixed cost per mile = sum of fixed monthly costs ÷ miles per month
+Fuel cost per mile (£) = (diesel pence per litre ÷ 100) × 4.54609 ÷ UK MPG
+Tolls cost per mile = monthly tolls ÷ miles per month
+Variable cost per mile = fuel + maintenance + tyres + your pay + other + tolls per mile
+All-in cost per mile = fixed cost per mile + variable cost per mile
+Loaded miles = miles per month × (1 − deadhead % ÷ 100)
+Break-even per loaded mile = total monthly cost ÷ loaded miles
+Minimum rate per loaded mile = break-even ÷ (1 − (factoring % + profit target %) ÷ 100)
+Monthly revenue target = minimum rate × loaded miles
+Monthly profit at target = revenue − factoring fee − total monthly cost</div>
+  <p>The engine lives in <code>src/calc.mjs</code>. The browser and the static build import the same file, and <code>npm test</code> runs 12 unit tests with hand-calculated fixtures. If factoring % plus profit target % is 100% or more, the calculator returns an error instead of a divide-by-zero or negative rate.</p>
+
+  <h2>Break-even rate for a trip</h2>
+  <div class="formula">Total miles = loaded miles + deadhead miles
+Total trip cost = cost per mile × total miles
+Break-even per loaded mile = total trip cost ÷ loaded miles
+Minimum rate = break-even ÷ (1 − (factoring % + profit target %) ÷ 100)
+Profit at target = revenue target − factoring fee − total cost</div>
+
+  <h2>Load profit</h2>
+  <div class="formula">Revenue = rate per loaded mile × loaded miles   (or fixed total pay)
+Total cost = cost per mile × (loaded miles + deadhead miles)
+Factoring fee = revenue × factoring % ÷ 100
+Net profit = revenue − total cost − factoring fee
+Margin % = net profit ÷ revenue × 100
+Break-even rate per loaded mile = total cost ÷ (loaded miles × (1 − factoring % ÷ 100))</div>
+
+  <h2>Fuel cost per mile</h2>
+  <div class="formula">Fuel cost per mile = (diesel pence per litre ÷ 100) × 4.54609 ÷ UK MPG
+Litres used = (miles ÷ UK MPG) × 4.54609</div>
+  <p>4.54609 is the number of litres in an imperial (UK) gallon. US gallons (3.78541 litres) are not used anywhere on this site.</p>
+
+  <h2>Factoring fee</h2>
+  <div class="formula">Fee = invoice × fee % ÷ 100
+Advance now = invoice × advance rate % ÷ 100
+Reserve later = invoice − advance − fee
+Net proceeds = invoice − fee
+Annualised cost on advance = (fee ÷ advance) × (365 ÷ days to pay) × 100</div>
+  <p>If the advance rate is 100%, the fee is collected separately and the reserve is shown as negative in the calculator.</p>
+
+  <h2>HMRC mileage allowance (simplified expenses)</h2>
+  <div class="formula">First 10,000 business miles × 45p
+Miles above 10,000 × 25p
+Total = first amount + remaining amount
+Effective rate = total ÷ business miles × 100 (pence per mile)</div>
+  <p>For tax year 2026/27, cars and vans only (not motorcycles). The illustrative tax savings multiply the total by 20% or 40% income tax — they ignore National Insurance, other allowances and other income. This is general information, not tax advice; always check GOV.UK or ask a qualified accountant.</p>
+
+  <h2 id="data-sources">Data sources &amp; automated updates</h2>
+  <ul>
+    <li><strong>UK road fuel prices:</strong> Department for Energy Security and Net Zero (DESNZ), <a href="https://www.gov.uk/government/statistics/weekly-road-fuel-prices" rel="noopener" target="_blank">Weekly road fuel prices</a> on GOV.UK. Published weekly, typically Tuesday morning, under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener" target="_blank">Open Government Licence v3.0</a>. RigMile downloads the latest CSV attachment through the GOV.UK Content API, validates every value, and commits an updated snapshot. Latest week on this build: 14 December 2026 (published 15 December 2026).</li>
+    <li><strong>HMRC mileage rates:</strong> GOV.UK guidance on simplified expenses and travel for work. Rates are stored in <code>src/calc.mjs</code> and reviewed when HMRC changes them.</li>
+    <li><strong>Example presets:</strong> all starting figures in the calculator are illustrative placeholders written for this site. They are not derived from a survey and are not industry benchmarks. Replace them with your own costs.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>Calculators do not include income tax, Corporation Tax, National Insurance, VAT returns or capital allowances unless a specific page says so.</li>
+    <li>Depreciation, residual values, insurance no-claims history and repair risk vary by vehicle; use realistic reserves.</li>
+    <li>Diesel prices are UK weekly averages; your forecourt or fuel card price may differ.</li>
+    <li>Nothing on this site is financial, tax, legal or safety advice. Results are estimates based solely on the numbers you enter.</li>
+  </ul>
+
+  <h2>Privacy &amp; monetization</h2>
+  <p>All calculations run in your browser. Inputs are saved only in your browser’s localStorage and can be shared through URL query parameters you choose to copy. See the <a href="/rigmile/privacy/">privacy page</a> for details. The site is free to use; if advertising or partner links are enabled in future they will be labelled, and the site configuration in <code>site.config.json</code> and <code>data/partners.json</code> controls them.</p>
+</section>
+<!-- ad-slot:footer (disabled: set adsenseClient in site.config.json) -->
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/rigmile/" style="margin-bottom:10px">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RigMile UK<small>UK · GBP (£)</small></span>
+        </a>
+        <p>Free calculators for UK HGV owner-drivers, van couriers and sole traders. No signup, no accounts — your numbers stay in your browser. Prices in GBP (£).</p>
+        <p style="font-size:0.82rem">Latest UK diesel: <strong>184.74p/litre</strong> (week ending 14 December 2026).</p>
+      </div>
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/rigmile/">HGV cost per mile calculator</a></li>
+          <li><a href="/rigmile/break-even-rate-calculator/">Break-even rate calculator</a></li>
+          <li><a href="/rigmile/load-profit-calculator/">Load profit calculator</a></li>
+          <li><a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel cost per mile</a></li>
+          <li><a href="/rigmile/van-courier-cost-per-mile-calculator/">Van courier calculator</a></li>
+          <li><a href="/rigmile/factoring-fee-calculator/">Factoring fee calculator</a></li>
+          <li><a href="/rigmile/hmrc-mileage-allowance-calculator/">HMRC mileage allowance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>UK fuel data</h3>
+        <ul>
+          <li><a href="/rigmile/uk-diesel-price/">UK diesel price history</a></li>
+          <li><a href="/rigmile/uk-diesel-price/#fuel-cost-table">Fuel cost per mile at today’s price</a></li>
+          <li><a href="/rigmile/methodology/#data-sources">Data sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="/rigmile/methodology/">Methodology &amp; formulas</a></li>
+          <li><a href="/rigmile/about/">About</a></li>
+          <li><a href="/rigmile/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Estimates only — not financial, tax or legal advice.</strong> Results depend entirely on the numbers you enter. Default values and presets are illustrative examples, not industry benchmarks. Verify costs against your own records and speak to a qualified accountant before making business decisions.</p>
+      <p>Fuel price data: Department for Energy Security and Net Zero (DESNZ), <em>Weekly road fuel prices</em>, published on GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0. Latest week on this build: 14 December 2026. RigMile UK is independent and not affiliated with DESNZ, GOV.UK, HMRC or any carrier, broker or factor.</p>
+      <p>&copy; 2026 RigMile UK. Built as a static site — no login, no paywall. Prices in GBP (£), UK time.</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="uk-fuel-latest">{"dieselPpl":184.74,"petrolPpl":150.6,"latestDate":"2026-12-14","source":"DESNZ Weekly road fuel prices (GOV.UK)"}</script>
+<script type="module" src="/rigmile/assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Break-Even Rate Calculator for Trucking Loads (UK) | RigMile UK</title>
+<meta name="description" content="Free UK break-even rate calculator for haulage loads. Work out your break-even and minimum rate per loaded mile with empty running, factoring fees and profit target in GBP.">
+<link rel="canonical" href="https://cpyatescy-cmd.github.io/rigmile/break-even-rate-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a111d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="RigMile UK">
+<meta property="og:title" content="Break-Even Rate Calculator for Trucking Loads (UK) | RigMile UK">
+<meta property="og:description" content="Free UK break-even rate calculator for haulage loads. Work out your break-even and minimum rate per loaded mile with empty running, factoring fees and profit target in GBP.">
+<meta property="og:url" content="https://cpyatescy-cmd.github.io/rigmile/break-even-rate-calculator/">
+<meta property="og:image" content="https://cpyatescy-cmd.github.io/rigmile/assets/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Break-Even Rate Calculator for Trucking Loads (UK) | RigMile UK">
+<meta name="twitter:description" content="Free UK break-even rate calculator for haulage loads. Work out your break-even and minimum rate per loaded mile with empty running, factoring fees and profit target in GBP.">
+<link rel="icon" href="/rigmile/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/rigmile/assets/styles.css">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RigMile UK — Break-Even Rate Calculator","description":"Break-even and minimum rate per loaded mile calculator for UK haulage loads, in GBP.","url":"https://cpyatescy-cmd.github.io/rigmile/break-even-rate-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript for live calculation; example results are shown without it.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"inLanguage":"en-GB","publisher":{"@type":"Organization","name":"RigMile UK"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a break-even rate per loaded mile?","acceptedAnswer":{"@type":"Answer","text":"It is the minimum rate you must charge for every loaded mile so that the whole trip — including empty miles, fuel, finance, maintenance and your own pay — costs you nothing. Any rate above it starts to produce a profit."}},{"@type":"Question","name":"Why divide by loaded miles instead of total miles?","acceptedAnswer":{"@type":"Answer","text":"You pay running costs on every mile, including deadhead, but you only invoice the loaded miles. Dividing the total trip cost by loaded miles spreads the cost of the empty leg across the miles that actually earn money."}},{"@type":"Question","name":"How do I add profit and factoring to my break-even rate?","acceptedAnswer":{"@type":"Answer","text":"Both come off gross revenue, so divide the break-even rate by (1 − factoring fee % − profit target %). For example, a £3.02 break-even rate with a 3% factoring fee and a 15% profit target becomes £3.02 ÷ 0.82 = £3.69 per loaded mile."}},{"@type":"Question","name":"Does this calculator use UK gallons?","acceptedAnswer":{"@type":"Answer","text":"Yes. Fuel economy is in UK (imperial) MPG and diesel is entered in pence per litre. The engine converts with 4.54609 litres per imperial gallon. All costs and rates are in GBP (£)."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpyatescy-cmd.github.io/rigmile/"},{"@type":"ListItem","position":2,"name":"Break-even rate calculator","item":"https://cpyatescy-cmd.github.io/rigmile/break-even-rate-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/rigmile/" aria-label="RigMile UK home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>RigMile UK<small>UK · GBP (£)</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/rigmile/">Cost per Mile</a>
+      <a href="/rigmile/load-profit-calculator/" aria-current="page">Load Profit</a>
+      <a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel Cost</a>
+      <a href="/rigmile/factoring-fee-calculator/">Factoring</a>
+      <a href="/rigmile/van-courier-cost-per-mile-calculator/">Van Courier</a>
+      <a href="/rigmile/hmrc-mileage-allowance-calculator/">Mileage</a>
+      <a href="/rigmile/uk-diesel-price/">Diesel Price</a>
+      <a href="/rigmile/methodology/">Methodology</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/rigmile/">Home</a></li><li><a href="/rigmile/">Home</a></li><li aria-current="page">Break-even rate calculator</li></ol></nav>
+<main id="main">
+<div class="wrap page-head">
+  <p class="eyebrow">Rate check</p>
+  <h1>Break-even rate calculator for UK haulage loads</h1>
+  <p class="lede">Find the lowest rate per loaded mile you can accept for a specific trip without losing money — then add factoring fees and your profit target to get the number to quote.</p>
+</div>
+<section class="wrap"><div class="calc" data-calc-root>
+  <div class="calc-top">
+    <strong style="font-size:1.02rem">Break-even rate calculator</strong>
+    
+  </div>
+  <div class="calc-layout">
+    <form data-calc="breakeven" novalidate>
+    <fieldset class="fieldset">
+      <legend>The trip</legend>
+      <div class="fields">
+        <div class="field">
+        <label for="be-costPerMile">Your all-in cost per mile</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="be-costPerMile" name="costPerMile" value="2.63" step="0.01" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+        </div>
+        <span class="hint">From the cost per mile calculator</span>
+      </div>
+        <div class="field">
+        <label for="be-loadedMiles">Loaded (paid) miles</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="be-loadedMiles" name="loadedMiles" value="300" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="be-deadheadMiles">Empty / deadhead miles</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="be-deadheadMiles" name="deadheadMiles" value="45" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">mi</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+    <fieldset class="fieldset">
+      <legend>Factoring &amp; margin</legend>
+      <div class="fields">
+        <div class="field">
+        <label for="be-factoringPct">Factoring fee</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="be-factoringPct" name="factoringPct" value="3" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">%</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="be-profitTargetPct">Profit target</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="be-profitTargetPct" name="profitTargetPct" value="15" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">%</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+  </form>
+    <aside class="results" aria-label="Results">
+      <h2>Load rate check</h2>
+      <div class="result-hero">
+        <div class="label">Minimum rate per loaded mile</div>
+        <div class="value"><span data-out="be.minRatePerLoadedMile" data-format="gbp">£3.69</span></div>
+      </div>
+      <div class="result-grid">
+        <div class="result"><div class="label">Break-even / loaded mile</div><div class="value"><span data-out="be.breakEvenPerLoadedMile" data-format="gbp3">£3.024</span></div></div>
+        <div class="result"><div class="label">Total trip cost</div><div class="value"><span data-out="be.totalCost" data-format="gbp">£907.35</span></div></div>
+        <div class="result"><div class="label">Total miles</div><div class="value"><span data-out="be.totalMiles" data-format="num">345</span></div></div>
+        <div class="result"><div class="label">Revenue target for load</div><div class="value"><span data-out="be.revenueTarget" data-format="gbp">£1,106.52</span></div></div>
+        <div class="result"><div class="label">Factoring fee at target</div><div class="value"><span data-out="be.factoringFee" data-format="gbp">£33.20</span></div></div>
+        <div class="result"><div class="label">Profit at target</div><div class="value"><span data-out="be.profitAtTarget" data-format="gbp" data-sign="profit">£165.98</span></div></div>
+      </div>
+      <div class="error-box" data-error role="alert" hidden></div>
+      <div class="verdict" data-verdict aria-live="polite"></div>
+      <div class="calc-actions">
+        
+      </div>
+      <p class="calc-foot">GBP (£) · UK gallons &amp; miles. Your figures stay in your browser (localStorage) and are never uploaded.</p>
+    </aside>
+  </div>
+</div></section>
+<section class="wrap prose">
+  <h2>What the break-even rate per loaded mile means</h2>
+  <p>Every trip has two kinds of miles: the loaded miles you invoice and the empty (deadhead) miles you drive to collect or get home. Your truck spends money on both. Break-even per loaded mile divides the total cost of the trip — all miles, all costs — by the loaded miles only.</p>
+  <div class="formula">Total miles = loaded miles + deadhead miles
+Trip cost = your all-in cost per mile × total miles
+Break-even per loaded mile = trip cost ÷ loaded miles
+Minimum rate to quote = break-even ÷ (1 − factoring % − profit target %)</div>
+  <p>The default example uses an all-in cost of £2.63 per mile, 300 loaded miles and 45 empty miles. That is 345 miles at a total cost of £907.35, so you break even at <strong>£3.02</strong> per loaded mile. With a 3% factoring fee and a 15% profit target, the minimum quote is <strong>£3.69</strong> per loaded mile — <strong>£1,106.52</strong> for the load, leaving <strong>£165.98</strong> profit after factoring.</p>
+
+  <h2>How deadhead affects the rate you need (£2.63 cost per mile)</h2>
+  <p>Assuming a £2.63 all-in cost per mile on a 500-loaded-mile trip, here is how empty running pushes up the rate you need to quote. Same truck, same costs — only the deadhead percentage changes.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Deadhead %</th><th class="num">Break-even / loaded mile</th><th class="num">Min rate (3% factoring, 15% profit)</th><th class="num">Revenue for 500 loaded miles</th></tr></thead>
+      <tbody><tr><td>0%</td><td class="num">£2.630</td><td class="num">£3.21</td><td class="num">£1,604</td></tr>
+<tr><td>10%</td><td class="num">£2.922</td><td class="num">£3.56</td><td class="num">£1,782</td></tr>
+<tr><td>20%</td><td class="num">£3.287</td><td class="num">£4.01</td><td class="num">£2,005</td></tr>
+<tr><td>30%</td><td class="num">£3.757</td><td class="num">£4.58</td><td class="num">£2,291</td></tr></tbody>
+    </table>
+  </div>
+  <p>Find your own cost per mile first with the <a href="/rigmile/">HGV cost per mile calculator</a>, then come back here with that figure. If you are checking a specific offer, the <a href="/rigmile/load-profit-calculator/">load profit calculator</a> shows the net profit in pounds after costs and factoring.</p>
+  <div class="callout"><strong>Tip:</strong> when a broker quotes a rate “per loaded mile”, check the empty miles to collection and the return leg before you accept. A rate that looks strong on a short loaded leg can fall below break-even once deadhead is included.</div>
+</section>
+<section class="wrap faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading">Frequently asked questions</h2>
+  <details><summary>What is a break-even rate per loaded mile?</summary><p>It is the minimum rate you must charge for every loaded mile so that the whole trip — including empty miles, fuel, finance, maintenance and your own pay — costs you nothing. Any rate above it starts to produce a profit.</p></details>
+  <details><summary>Why divide by loaded miles instead of total miles?</summary><p>You pay running costs on every mile, including deadhead, but you only invoice the loaded miles. Dividing the total trip cost by loaded miles spreads the cost of the empty leg across the miles that actually earn money.</p></details>
+  <details><summary>How do I add profit and factoring to my break-even rate?</summary><p>Both come off gross revenue, so divide the break-even rate by (1 − factoring fee % − profit target %). For example, a £3.02 break-even rate with a 3% factoring fee and a 15% profit target becomes £3.02 ÷ 0.82 = £3.69 per loaded mile.</p></details>
+  <details><summary>Does this calculator use UK gallons?</summary><p>Yes. Fuel economy is in UK (imperial) MPG and diesel is entered in pence per litre. The engine converts with 4.54609 litres per imperial gallon. All costs and rates are in GBP (£).</p></details>
+</section>
+<!-- ad-slot:footer (disabled: set adsenseClient in site.config.json) -->
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/rigmile/" style="margin-bottom:10px">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RigMile UK<small>UK · GBP (£)</small></span>
+        </a>
+        <p>Free calculators for UK HGV owner-drivers, van couriers and sole traders. No signup, no accounts — your numbers stay in your browser. Prices in GBP (£).</p>
+        <p style="font-size:0.82rem">Latest UK diesel: <strong>184.74p/litre</strong> (week ending 14 December 2026).</p>
+      </div>
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/rigmile/">HGV cost per mile calculator</a></li>
+          <li><a href="/rigmile/break-even-rate-calculator/">Break-even rate calculator</a></li>
+          <li><a href="/rigmile/load-profit-calculator/">Load profit calculator</a></li>
+          <li><a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel cost per mile</a></li>
+          <li><a href="/rigmile/van-courier-cost-per-mile-calculator/">Van courier calculator</a></li>
+          <li><a href="/rigmile/factoring-fee-calculator/">Factoring fee calculator</a></li>
+          <li><a href="/rigmile/hmrc-mileage-allowance-calculator/">HMRC mileage allowance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>UK fuel data</h3>
+        <ul>
+          <li><a href="/rigmile/uk-diesel-price/">UK diesel price history</a></li>
+          <li><a href="/rigmile/uk-diesel-price/#fuel-cost-table">Fuel cost per mile at today’s price</a></li>
+          <li><a href="/rigmile/methodology/#data-sources">Data sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="/rigmile/methodology/">Methodology &amp; formulas</a></li>
+          <li><a href="/rigmile/about/">About</a></li>
+          <li><a href="/rigmile/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Estimates only — not financial, tax or legal advice.</strong> Results depend entirely on the numbers you enter. Default values and presets are illustrative examples, not industry benchmarks. Verify costs against your own records and speak to a qualified accountant before making business decisions.</p>
+      <p>Fuel price data: Department for Energy Security and Net Zero (DESNZ), <em>Weekly road fuel prices</em>, published on GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0. Latest week on this build: 14 December 2026. RigMile UK is independent and not affiliated with DESNZ, GOV.UK, HMRC or any carrier, broker or factor.</p>
+      <p>&copy; 2026 RigMile UK. Built as a static site — no login, no paywall. Prices in GBP (£), UK time.</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="uk-fuel-latest">{"dieselPpl":184.74,"petrolPpl":150.6,"latestDate":"2026-12-14","source":"DESNZ Weekly road fuel prices (GOV.UK)"}</script>
+<script type="module" src="/rigmile/assets/app.js"></script>
+</body>
+</html>

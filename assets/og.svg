@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="RigMile UK — cost per mile calculators in GBP">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1727"/>
+      <stop offset="1" stop-color="#0a111d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#f6a821" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f6a821" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="72" y="84" width="76" height="76" rx="18" fill="#f6a821"/>
+  <text x="110" y="138" text-anchor="middle" font-family="Consolas, monospace" font-weight="800" font-size="46" fill="#1c1302">R</text>
+  <text x="168" y="136" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="42" fill="#e9f0fa">RigMile UK</text>
+  <text x="74" y="270" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="72" fill="#ffffff" letter-spacing="-2">What does your truck</text>
+  <text x="74" y="352" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="72" fill="#ffbe4a" letter-spacing="-2">really cost per mile?</text>
+  <text x="74" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#9bacc6">Free HGV, van courier, fuel, factoring and HMRC mileage calculators</text>
+  <text x="74" y="470" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#9bacc6">GBP prices · pence per litre diesel · UK MPG · GOV.UK weekly fuel data</text>
+  <g font-family="Consolas, monospace" font-weight="700" font-size="26">
+    <rect x="74" y="524" width="250" height="54" rx="12" fill="#16243c" stroke="#2c4a72"/>
+    <text x="199" y="559" text-anchor="middle" fill="#e9f0fa">Cost per mile</text>
+    <rect x="340" y="524" width="270" height="54" rx="12" fill="#16243c" stroke="#2c4a72"/>
+    <text x="475" y="559" text-anchor="middle" fill="#e9f0fa">Break-even rate</text>
+    <rect x="626" y="524" width="250" height="54" rx="12" fill="#16243c" stroke="#2c4a72"/>
+    <text x="751" y="559" text-anchor="middle" fill="#e9f0fa">Load profit</text>
+  </g>
+</svg>

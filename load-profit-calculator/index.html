@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trucking Load Profit Calculator UK (GBP) | RigMile UK</title>
+<meta name="description" content="Free UK load profit calculator for owner-drivers and hauliers. Enter a rate, loaded and empty miles and cost per mile to see net profit, margin and break-even rate in GBP.">
+<link rel="canonical" href="https://cpyatescy-cmd.github.io/rigmile/load-profit-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a111d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="RigMile UK">
+<meta property="og:title" content="Trucking Load Profit Calculator UK (GBP) | RigMile UK">
+<meta property="og:description" content="Free UK load profit calculator for owner-drivers and hauliers. Enter a rate, loaded and empty miles and cost per mile to see net profit, margin and break-even rate in GBP.">
+<meta property="og:url" content="https://cpyatescy-cmd.github.io/rigmile/load-profit-calculator/">
+<meta property="og:image" content="https://cpyatescy-cmd.github.io/rigmile/assets/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Trucking Load Profit Calculator UK (GBP) | RigMile UK">
+<meta name="twitter:description" content="Free UK load profit calculator for owner-drivers and hauliers. Enter a rate, loaded and empty miles and cost per mile to see net profit, margin and break-even rate in GBP.">
+<link rel="icon" href="/rigmile/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/rigmile/assets/styles.css">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"RigMile UK — Load Profit Calculator","description":"Check trucking load profit, margin and break-even rate in GBP before accepting a load.","url":"https://cpyatescy-cmd.github.io/rigmile/load-profit-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript for live calculation; example results are shown without it.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"inLanguage":"en-GB","publisher":{"@type":"Organization","name":"RigMile UK"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate profit on a trucking load?","acceptedAnswer":{"@type":"Answer","text":"Multiply your all-in cost per mile by the total miles for the load, including deadhead. Subtract that cost and any factoring fee from the gross revenue. What is left is net profit. Divide net profit by loaded miles to see profit per loaded mile, and by revenue to see your margin."}},{"@type":"Question","name":"Why does my profit look small on a good rate per mile?","acceptedAnswer":{"@type":"Answer","text":"Empty miles and factoring fees are the usual reasons. In the example on this page a £3.25 rate on 300 loaded miles becomes only a few pounds of profit once 45 deadhead miles, £2.63 per mile of costs and a 3% factoring fee are counted. Always check the load on total miles, not just the headline loaded-mile rate."}},{"@type":"Question","name":"Can I enter a fixed price for the whole load?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change “How is the load priced?” to “Fixed total pay for the load” and enter the total pounds offered. The calculator converts it to revenue and compares it with your cost on all miles."}},{"@type":"Question","name":"Does the calculator include waiting time or extra stops?","acceptedAnswer":{"@type":"Answer","text":"Not automatically. If a load includes long waiting time, additional stops or unloading labour, add an allowance to your cost per mile or treat it as a separate cost before deciding. The calculator prices distance, fuel, deadhead and factoring."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpyatescy-cmd.github.io/rigmile/"},{"@type":"ListItem","position":2,"name":"Load profit calculator","item":"https://cpyatescy-cmd.github.io/rigmile/load-profit-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/rigmile/" aria-label="RigMile UK home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>RigMile UK<small>UK · GBP (£)</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/rigmile/">Cost per Mile</a>
+      <a href="/rigmile/load-profit-calculator/" aria-current="page">Load Profit</a>
+      <a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel Cost</a>
+      <a href="/rigmile/factoring-fee-calculator/">Factoring</a>
+      <a href="/rigmile/van-courier-cost-per-mile-calculator/">Van Courier</a>
+      <a href="/rigmile/hmrc-mileage-allowance-calculator/">Mileage</a>
+      <a href="/rigmile/uk-diesel-price/">Diesel Price</a>
+      <a href="/rigmile/methodology/">Methodology</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/rigmile/">Home</a></li><li><a href="/rigmile/">Home</a></li><li aria-current="page">Load profit calculator</li></ol></nav>
+<main id="main">
+<div class="wrap page-head">
+  <p class="eyebrow">Load board check</p>
+  <h1>Trucking load profit calculator (UK)</h1>
+  <p class="lede">Check a load before you accept it. Enter the rate, loaded and empty miles, your cost per mile and any factoring fee to see net profit in pounds, margin and profit per loaded mile.</p>
+</div>
+<section class="wrap"><div class="calc" data-calc-root>
+  <div class="calc-top">
+    <strong style="font-size:1.02rem">Load profit calculator</strong>
+    
+  </div>
+  <div class="calc-layout">
+    <form data-calc="loadprofit" novalidate>
+    <fieldset class="fieldset">
+      <legend>The load</legend>
+      <div class="fields">
+        <div class="field wide">
+          <label for="lp-payMode">How is the load priced?</label>
+          <select id="lp-payMode" name="payMode">
+            <option value="rate" selected>Rate per loaded mile (£/mile)</option>
+            <option value="total">Fixed total pay for the load (£)</option>
+          </select>
+        </div>
+        <div class="field" data-pay-mode="rate">
+          <label for="lp-ratePerLoadedMile">Rate per loaded mile</label>
+          <div class="input-wrap has-prefix"><span class="affix" aria-hidden="true">£</span>
+            <input type="number" id="lp-ratePerLoadedMile" name="ratePerLoadedMile" value="3.25" step="0.01" min="0" inputmode="decimal" autocomplete="off">
+            <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+          </div>
+        </div>
+        <div class="field" data-pay-mode="total" hidden>
+          <label for="lp-totalPay">Total pay for the load</label>
+          <div class="input-wrap has-prefix"><span class="affix" aria-hidden="true">£</span>
+            <input type="number" id="lp-totalPay" name="totalPay" value="975" step="0.01" min="0" inputmode="decimal" autocomplete="off" disabled>
+          </div>
+        </div>
+        <div class="field">
+        <label for="lp-loadedMiles">Loaded (paid) miles</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="lp-loadedMiles" name="loadedMiles" value="300" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="lp-deadheadMiles">Empty / deadhead miles</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="lp-deadheadMiles" name="deadheadMiles" value="45" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">mi</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+    <fieldset class="fieldset">
+      <legend>Your costs</legend>
+      <div class="fields">
+        <div class="field">
+        <label for="lp-costPerMile">Your all-in cost per mile</label>
+        <div class="input-wrap has-prefix has-suffix">
+          <span class="affix" aria-hidden="true">£</span>
+          <input type="number" id="lp-costPerMile" name="costPerMile" value="2.63" step="0.01" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">/mi</span>
+        </div>
+        
+      </div>
+        <div class="field">
+        <label for="lp-factoringPct">Factoring fee</label>
+        <div class="input-wrap has-suffix">
+          
+          <input type="number" id="lp-factoringPct" name="factoringPct" value="3" step="any" min="0" inputmode="decimal" autocomplete="off">
+          <span class="affix affix-suffix" aria-hidden="true">%</span>
+        </div>
+        
+      </div>
+      </div>
+    </fieldset>
+  </form>
+    <aside class="results" aria-label="Results">
+      <h2>Load result</h2>
+      <div class="result-hero">
+        <div class="label">Net profit on this load</div>
+        <div class="value"><span data-out="lp.netProfit" data-format="gbp" data-sign="profit">£38.40</span></div>
+      </div>
+      <div class="result-grid">
+        <div class="result"><div class="label">Gross revenue</div><div class="value"><span data-out="lp.revenue" data-format="gbp">£975.00</span></div></div>
+        <div class="result"><div class="label">Operating cost</div><div class="value"><span data-out="lp.totalCost" data-format="gbp">£907.35</span></div></div>
+        <div class="result"><div class="label">Factoring fee</div><div class="value"><span data-out="lp.factoringFee" data-format="gbp">£29.25</span></div></div>
+        <div class="result"><div class="label">Break-even / loaded mile</div><div class="value"><span data-out="lp.breakEvenRatePerLoadedMile" data-format="gbp3">£3.118</span></div></div>
+        <div class="result"><div class="label">Profit / loaded mile</div><div class="value"><span data-out="lp.profitPerLoadedMile" data-format="gbp">£0.13</span></div></div>
+        <div class="result"><div class="label">Profit / total mile</div><div class="value"><span data-out="lp.profitPerTotalMile" data-format="gbp">£0.11</span></div></div>
+        <div class="result"><div class="label">Gross rate / total mile</div><div class="value"><span data-out="lp.grossRatePerTotalMile" data-format="gbp3">£2.826</span></div></div>
+        <div class="result"><div class="label">Total miles</div><div class="value"><span data-out="lp.totalMiles" data-format="num">345</span></div></div>
+        <div class="result"><div class="label">Net margin</div><div class="value"><span data-out="lp.marginPct" data-format="pct">3.9%</span></div></div>
+      </div>
+      <div class="error-box" data-error role="alert" hidden></div>
+      <div class="verdict" data-verdict aria-live="polite"></div>
+      <div class="calc-actions">
+        <button type="button" class="btn" data-use-cpm>Use my saved cost per mile</button>
+      </div>
+      <p class="calc-foot">GBP (£) · UK gallons &amp; miles. Your figures stay in your browser (localStorage) and are never uploaded.</p>
+    </aside>
+  </div>
+</div></section>
+<section class="wrap prose">
+  <h2>How to check a load in 30 seconds</h2>
+  <ol>
+    <li>Enter the offered rate per loaded mile, or switch to a fixed total price for the load.</li>
+    <li>Add the loaded miles and the empty miles to collection and from delivery.</li>
+    <li>Enter your all-in cost per mile — press <strong>Use my saved cost per mile</strong> to pull it from the <a href="/rigmile/">cost per mile calculator</a> on this device.</li>
+    <li>Add your factoring fee if you factor invoices. The net profit figure turns red when a load loses money.</li>
+  </ol>
+  <div class="formula">Revenue = rate per loaded mile × loaded miles  (or fixed total pay)
+Total miles = loaded miles + deadhead miles
+Operating cost = your cost per mile × total miles
+Net profit = revenue − operating cost − factoring fee
+Break-even rate per loaded mile = operating cost ÷ (loaded miles × (1 − factoring %))</div>
+
+  <h2>Worked example: is a £3.25 rate worth taking?</h2>
+  <p>In the default example the load pays £3.25 per loaded mile over 300 loaded miles, with 45 empty miles, a cost of £2.63 per mile and a 3% factoring fee. Revenue is <strong>£975.00</strong>, operating cost on 345 miles is <strong>£907.35</strong> and factoring takes <strong>£29.25</strong>. Net profit is <strong>£38.40</strong> — a margin of 3.9% — and the break-even rate on this lane is <strong>£3.12</strong> per loaded mile.</p>
+  <p>Same load, different rates:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Rate / loaded mile</th><th class="num">Revenue</th><th class="num">Net profit</th><th class="num">Profit / loaded mile</th><th class="num">Margin</th></tr></thead>
+      <tbody>
+<tr><td>£2.75</td><td class="num">£825.00</td><td class="num">-£107.10</td><td class="num">-£0.36</td><td class="num">-13.0%</td></tr>
+<tr><td>£3.00</td><td class="num">£900.00</td><td class="num">-£34.35</td><td class="num">-£0.11</td><td class="num">-3.8%</td></tr>
+<tr><td>£3.25</td><td class="num">£975.00</td><td class="num">£38.40</td><td class="num">£0.13</td><td class="num">3.9%</td></tr>
+<tr><td>£3.50</td><td class="num">£1,050.00</td><td class="num">£111.15</td><td class="num">£0.37</td><td class="num">10.6%</td></tr>
+<tr><td>£3.75</td><td class="num">£1,125.00</td><td class="num">£183.90</td><td class="num">£0.61</td><td class="num">16.3%</td></tr>
+<tr><td>£4.00</td><td class="num">£1,200.00</td><td class="num">£256.65</td><td class="num">£0.86</td><td class="num">21.4%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>This is why a load can look healthy at £3.25 per loaded mile and still barely pay for itself after empty running and factoring. Know your numbers before you bid, and check the rate against your own <a href="/rigmile/break-even-rate-calculator/">break-even rate</a>.</p>
+
+  <h2>Red flags to price in before you accept</h2>
+  <div class="two-col">
+    <div class="card">
+      <h3>Distance and time</h3>
+      <ul>
+        <li>Long empty runs to collection or back from delivery</li>
+        <li>Multi-drop loads that add hours but not miles</li>
+        <li>Congestion, London zones, ULEZ and tolls</li>
+        <li>Tipping or waiting time that keeps the truck earning nothing</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Money and paperwork</h3>
+      <ul>
+        <li>60–90 day payment terms that force you to factor</li>
+        <li>Factoring fees and minimum volume charges</li>
+        <li>Fuel price swings — diesel is priced weekly and can move quickly</li>
+        <li>Damage, demurrage or failed-collection penalties</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="wrap faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading">Frequently asked questions</h2>
+  <details><summary>How do I calculate profit on a trucking load?</summary><p>Multiply your all-in cost per mile by the total miles for the load, including deadhead. Subtract that cost and any factoring fee from the gross revenue. What is left is net profit. Divide net profit by loaded miles to see profit per loaded mile, and by revenue to see your margin.</p></details>
+  <details><summary>Why does my profit look small on a good rate per mile?</summary><p>Empty miles and factoring fees are the usual reasons. In the example on this page a £3.25 rate on 300 loaded miles becomes only a few pounds of profit once 45 deadhead miles, £2.63 per mile of costs and a 3% factoring fee are counted. Always check the load on total miles, not just the headline loaded-mile rate.</p></details>
+  <details><summary>Can I enter a fixed price for the whole load?</summary><p>Yes. Change “How is the load priced?” to “Fixed total pay for the load” and enter the total pounds offered. The calculator converts it to revenue and compares it with your cost on all miles.</p></details>
+  <details><summary>Does the calculator include waiting time or extra stops?</summary><p>Not automatically. If a load includes long waiting time, additional stops or unloading labour, add an allowance to your cost per mile or treat it as a separate cost before deciding. The calculator prices distance, fuel, deadhead and factoring.</p></details>
+</section>
+<!-- ad-slot:footer (disabled: set adsenseClient in site.config.json) -->
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/rigmile/" style="margin-bottom:10px">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>RigMile UK<small>UK · GBP (£)</small></span>
+        </a>
+        <p>Free calculators for UK HGV owner-drivers, van couriers and sole traders. No signup, no accounts — your numbers stay in your browser. Prices in GBP (£).</p>
+        <p style="font-size:0.82rem">Latest UK diesel: <strong>184.74p/litre</strong> (week ending 14 December 2026).</p>
+      </div>
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="/rigmile/">HGV cost per mile calculator</a></li>
+          <li><a href="/rigmile/break-even-rate-calculator/">Break-even rate calculator</a></li>
+          <li><a href="/rigmile/load-profit-calculator/">Load profit calculator</a></li>
+          <li><a href="/rigmile/fuel-cost-per-mile-calculator/">Fuel cost per mile</a></li>
+          <li><a href="/rigmile/van-courier-cost-per-mile-calculator/">Van courier calculator</a></li>
+          <li><a href="/rigmile/factoring-fee-calculator/">Factoring fee calculator</a></li>
+          <li><a href="/rigmile/hmrc-mileage-allowance-calculator/">HMRC mileage allowance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>UK fuel data</h3>
+        <ul>
+          <li><a href="/rigmile/uk-diesel-price/">UK diesel price history</a></li>
+          <li><a href="/rigmile/uk-diesel-price/#fuel-cost-table">Fuel cost per mile at today’s price</a></li>
+          <li><a href="/rigmile/methodology/#data-sources">Data sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="/rigmile/methodology/">Methodology &amp; formulas</a></li>
+          <li><a href="/rigmile/about/">About</a></li>
+          <li><a href="/rigmile/privacy/">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Estimates only — not financial, tax or legal advice.</strong> Results depend entirely on the numbers you enter. Default values and presets are illustrative examples, not industry benchmarks. Verify costs against your own records and speak to a qualified accountant before making business decisions.</p>
+      <p>Fuel price data: Department for Energy Security and Net Zero (DESNZ), <em>Weekly road fuel prices</em>, published on GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0. Latest week on this build: 14 December 2026. RigMile UK is independent and not affiliated with DESNZ, GOV.UK, HMRC or any carrier, broker or factor.</p>
+      <p>&copy; 2026 RigMile UK. Built as a static site — no login, no paywall. Prices in GBP (£), UK time.</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="uk-fuel-latest">{"dieselPpl":184.74,"petrolPpl":150.6,"latestDate":"2026-12-14","source":"DESNZ Weekly road fuel prices (GOV.UK)"}</script>
+<script type="module" src="/rigmile/assets/app.js"></script>
+</body>
+</html>
